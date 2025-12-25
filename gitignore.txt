@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual env
+.venv/
+venv/
+
+# Build
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Logs, DB
+logs/*.log
+database/localpedia.db
+
+# PyInstaller
+*.manifest
+*.dll
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+.cache/

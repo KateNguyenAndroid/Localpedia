@@ -1,0 +1,49 @@
+/* Dark theme */
+QMainWindow {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+QStatusBar {
+    background: #2a2a2a;
+    color: #ddd;
+}
+QLineEdit, QComboBox, QTextEdit, QListWidget, QTreeWidget, QTableWidget, QPlainTextEdit {
+    background: #252526;
+    color: #e0e0e0;
+    border: 1px solid #3c3c3c;
+    border-radius: 4px;
+}
+QPushButton {
+    background: #0e639c;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+QPushButton:disabled {
+    background: #3a708f;
+}
+QPushButton:hover {
+    background: #1177bb;
+}
+QMenuBar, QMenu {
+    background: #2d2d30;
+    color: #e0e0e0;
+}
+QProgressBar {
+    border: 1px solid #3c3c3c;
+    border-radius: 4px;
+    text-align: center;
+    color: #ddd;
+}
+QProgressBar::chunk {
+    background-color: #0e639c;
+    width: 10px;
+}
+QTableWidget {
+    gridline-color: #3c3c3c;
+}
+.highlight {
+    background-color: #554400;
+    color: #fff;
+}

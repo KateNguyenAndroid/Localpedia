@@ -1,0 +1,19 @@
+PySide6>=6.6,<6.8
+chardet>=5.2.0,<6.0
+python-docx>=0.8.11,<0.9
+PyMuPDF>=1.23.7,<1.24
+openpyxl>=3.1.2,<4.0
+python-pptx>=0.6.23,<0.7
+pytesseract>=0.3.10,<0.4
+Pillow>=10.0.0,<11.0
+watchdog>=3.0.0,<4.0
+# experimental .doc support; optional (not required for build)
+# textract>=1.6.5
+
+pytest>=8.2.0,<9.0
+pytest-cov>=4.1.0,<5.0
+coverage>=7.4.0,<8.0
+flake8>=6.1.0,<7.0
+black>=24.8.0,<25.0
+isort>=5.12.0,<6.0
+pyinstaller>=6.3.0,<7.0

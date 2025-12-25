@@ -1,0 +1,8 @@
+Hello world
+This is Localpedia, a local search tool.
+Another line with Python and java keywords.
+
+Một dòng tiếng Việt có dấu.
+Mot dong tieng Viet khong dau.
+
+"Exact phrase" line here.

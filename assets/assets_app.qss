@@ -1,0 +1,46 @@
+/* Light theme (default). Dark theme is in assets/themes/dark.qss */
+QMainWindow {
+    background: #ffffff;
+    color: #222;
+}
+QStatusBar {
+    background: #f3f3f3;
+}
+QLineEdit, QComboBox, QTextEdit, QListWidget, QTreeWidget, QTableWidget, QPlainTextEdit {
+    background: #ffffff;
+    color: #222222;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+QPushButton {
+    background: #2d7ff9;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+QPushButton:disabled {
+    background: #9bbcf7;
+}
+QPushButton:hover {
+    background: #2366cb;
+}
+QMenuBar, QMenu {
+    background: #f8f8f8;
+    color: #222;
+}
+QProgressBar {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+QProgressBar::chunk {
+    background-color: #2d7ff9;
+    width: 10px;
+}
+QTableWidget {
+    gridline-color: #ddd;
+}
+.highlight {
+    background-color: #fff2a8;
+}
